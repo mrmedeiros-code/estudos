@@ -15,7 +15,7 @@ body {
 }
 
 .hero {
-    min-height: 95vh;
+    min-height: 100vh;
 }
 
 #container-hero {
@@ -39,5 +39,17 @@ body {
 }
 
 #aboutme-text {
-    padding: 20px 50px 0;
+    padding: 30px 50px 0;
+}
+
+#about-me,
+#projects,
+#contact {
+    min-height: 85vh;
+}
+
+#about-me,
+#projects,
+#contact {
+    scroll-margin-top: 200px;
 }
