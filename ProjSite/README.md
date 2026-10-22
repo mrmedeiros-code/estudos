@@ -6,6 +6,7 @@ próxima commit:
 
     [NOTA 09/09: entendi o funcionamento do Scrollspy, mas ainda não tenho conteúdo para mostrar. Atualizei o estilo do Index. Adicionarei conteúdo no próximo commit]
     [NOTA 10/09: adicionei um texto na aba Sobre Mim, mas ainda falta atualizar mais coisas...(Também adicionei um pequeno Scrollspy!) Ajustei o bug da animação que mantinha o opacity em 1 mesmo antes da animação]
+    [NOTA 22/10: retornei ao projeto. Feito a inserção dos cards de projetos, ajustes na aba de Sobre, agora só falta ajustar a estilização e mexer na aba de Contatos. Estou pensando como posso organizar este projeto que, ainda FrontEnd, possa ter alguma API ou algum tipo de contato com Backend. Ainda estou pensando sobre a parte do jogo em RPG...]
 
 commits futuras:
     
@@ -15,3 +16,4 @@ commits futuras:
     4 - Criar o rpg em Java
     5 - Aprender e Criar uma API em Spring Boot básica
     6 - Finalizar o projéto
+
