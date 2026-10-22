@@ -20,11 +20,4 @@ app.MapControllerRoute(
     pattern: "{controller=Home}/{action=Index}")
     .WithStaticAssets();
 
-app.MapControllerRoute (
-    name: "Home.Sobre",
-    pattern: "Sobre",
-    defaults: new {controller = "Home", action = "Sobre"}
-);
-
-
 app.Run();
