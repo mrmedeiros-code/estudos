@@ -1,0 +1,7 @@
+/workspaces/estudos/ProjSite/bin/Release/net10.0/publish/ProjSite
+/workspaces/estudos/ProjSite/bin/Release/net10.0/publish/appsettings.Development.json
+/workspaces/estudos/ProjSite/bin/Release/net10.0/publish/appsettings.json
+/workspaces/estudos/ProjSite/bin/Release/net10.0/publish/ProjSite.dll
+/workspaces/estudos/ProjSite/bin/Release/net10.0/publish/ProjSite.deps.json
+/workspaces/estudos/ProjSite/bin/Release/net10.0/publish/ProjSite.runtimeconfig.json
+/workspaces/estudos/ProjSite/bin/Release/net10.0/publish/ProjSite.pdb
