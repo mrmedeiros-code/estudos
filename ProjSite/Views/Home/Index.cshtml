@@ -1,127 +1,146 @@
-﻿<!DOCTYPE html>
-<html lang="en">
+@section Styles {
+<link rel="stylesheet" href="/css/styles/style.css">
+}
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="~/css/styles/style.css">
-</head>
+<header class="hero page-section" id="hero-content">
+    <div class="container text-center" id="container-hero">
+        <h1 id="principal-text-hero">
+            Olá, sou Matheus e estou estudando para ser desenvolvedor fullstack
+        </h1>
+        <p id="secondary-text-hero">C# · ASP.NET Core · Bootstrap · Java · React · SQL</p>
+    </div>
+</header>
 
-<body>
+<section class="page-section" id="about-me">
+    <div class="container-md" id="aboutme-container">
+        <h2>Sobre mim</h2>
+        <div id="aboutme-text">
+            <p>
+                Estudante de Ciência da Computação e apaixonado por tecnologia e desenvolvimento de software. Tenho
+                dedicado minha trajetória ao aprendizado contínuo por meio de projetos acadêmicos e pessoais, com foco
+                principalmente no desenvolvimento web e de aplicações. Busco constantemente aprimorar minhas
+                habilidades utilizando tecnologias como C#, .NET, ASP.NET Core, Docker e SQL, desenvolvendo soluções que
+                unem desempenho, organização e boas práticas de programação.
+            </p>
+            <p>
+                Acredito que a melhor forma de aprender é colocando a teoria em prática. Por isso, gosto de criar
+                projetos
+                que me permitam entender não apenas o funcionamento das tecnologias individualmente, mas também como
+                elas
+                se integram para formar sistemas robustos, escaláveis e capazes de resolver problemas reais.
+            </p>
+            <p>
+                Além do desenvolvimento técnico, procuro evoluir constantemente em áreas como arquitetura de software,
+                bancos de dados, APIs, versionamento de código e metodologias de desenvolvimento. Tenho interesse em
+                compreender todo o ciclo de desenvolvimento de uma aplicação, desde o planejamento e modelagem até a
+                implementação e manutenção.
+            </p>
+            <p>
+                Meu objetivo é construir uma carreira como Desenvolvedor Full Stack, adquirindo experiência prática,
+                contribuindo para projetos de impacto e enfrentando novos desafios que impulsionem meu crescimento
+                profissional e técnico. Estou sempre aberto a aprender novas tecnologias e expandir meus conhecimentos
+                para entregar soluções cada vez melhores.
+            </p>
+            <p class="signature mb-0">Att, teteu.</p>
+        </div>
+    </div>
+</section>
 
-    <header class="hero" id="hero-content">
-        <div class="d-flex justify-content-center">
-            <div class="text-center" id="container-hero">
-                <h1 id="principal-text-hero" class="text-break">Olá, sou Matheus e estou estudando para <br> ser
-                    desenvolvedor fullstack</h1>
-                    <h4 id="secondary-text-hero">C# · ASP.NET Core · Bootstrap · Java · React · SQL</h4>
-                </div>
-
+<section class="page-section" id="projects">
+    <div class="container-lg">
+        <h2>Projetos</h2>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3" id="proj-card">
+            <div class="col">
+                <article class="card project-card h-100" role="button" tabindex="0"
+                         data-project-url=""
+                         aria-haspopup="dialog" aria-controls="project-dialog">
+                    <div class="card-body">
+                        <h3 class="card-title">Database Manager</h3>
+                        <p class="card-text">
+                            Gerenciador de banco de dados desenvolvido com C# base, Docker instalado manualmente,
+                            Dbeaver como cliente de banco e SQL Server de SGBD.
+                        </p>
+                    </div>
+                </article>
             </div>
-        </header>
+            <div class="col">
+                <article class="card project-card h-100" role="button" tabindex="0"
+                         data-project-url=""
+                         aria-haspopup="dialog" aria-controls="project-dialog">
+                    <div class="card-body">
+                        <h3 class="card-title">Portfólio</h3>
+                        <p class="card-text">Este é o meu portfólio. Feito com ASP.NET Core e Bootstrap.</p>
+                    </div>
+                </article>
+            </div>
+            <div class="col">
+                <article class="card project-card h-100" role="button" tabindex="0"
+                         data-project-url=""
+                         aria-haspopup="dialog" aria-controls="project-dialog">
+                    <div class="card-body">
+                        <h3 class="card-title">Sistema de Gerenciamento de Cinema</h3>
+                        <p class="card-text">
+                            Projeto acadêmico de um sistema de gerenciamento de cinema com Java e Java Swing com
+                            persistência de dados salvos em arquivos de texto.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </div>
+</section>
 
-        <main id="main-content">
-            <section id="about-me">
-                <div class="container-md" id="aboutme-container">
-                    <h1>Sobre mim</h1>
-                    <p class="text-break" id="aboutme-text">
-                        Estudante de Ciência da Computação e apaixonado por tecnologia e desenvolvimento de software.Tenho
-                        dedicado minha trajetória ao aprendizado contínuo por meio de projetos acadêmicos e pessoais,
-                        com foco principalmente no desenvolvimento web e de aplicações. Busco constantemente aprimorar
-                        minhas habilidades utilizando tecnologias como C#, .NET, ASP.NET Core, Docker e SQL, desenvolvendo
-                        soluções que unem desempenho, organização e boas práticas de programação.
+<dialog class="project-dialog" id="project-dialog" aria-labelledby="project-dialog-title"
+        aria-describedby="project-dialog-description">
+    <button class="project-dialog-close" type="button" aria-label="Fechar detalhes do projeto">
+        <i class="bi bi-x-lg" aria-hidden="true"></i>
+    </button>
+    <a class="project-dialog-link" id="project-dialog-link" target="_blank"
+       rel="noopener noreferrer" hidden>
+        <div class="project-dialog-media" id="project-dialog-media" role="img"
+             aria-label="Espaço reservado para a imagem do projeto">
+            <i class="bi bi-image" aria-hidden="true"></i>
+            <span id="project-dialog-image-label">Imagem do projeto</span>
+        </div>
+    </a>
+    <div class="project-dialog-caption">
+        <h3 id="project-dialog-title"></h3>
+        <p id="project-dialog-description"></p>
+    </div>
+</dialog>
 
-                        <br />
-                        <br />
+<section class="page-section" id="contact">
+    <div class="container text-center">
+        <h2>Contato</h2>
+        <p class="contact-intro">
+            Ta afim de trocar uma ideia ou até mesmo jogar algo, sei lá
+        </p>
+        <div class="contact-options" aria-label="Canais de contato de exemplo">
+            <div class="contact-email-preview">
+                <span class="contact-icon" aria-hidden="true">
+                    <i class="bi bi-envelope"></i>
+                </span>
+                <span class="contact-email-copy">
+                    <span class="contact-label">E-mail</span>
+                    <strong class="contact-email-value">matheusrodrigues03.contato@gmail.com</strong>
+                </span>
+            </div>
+            <div class="contact-social-preview">
+                <i class="bi bi-github" aria-hidden="true"></i>
+                <a href="https://github.com/mrmedeiros-code" style="text-decoration: none; color: black;">
+                    <span>GitHub</span>
+                </a>
+                <br>
+                <i class="bi bi-instagram" aria-hidden="true"></i>
+                <a href="https://www.instagram.com/matheueu/" style="text-decoration: none; color: black;">
+                    <span>Instagram</span>
+                </a>
+            </div>
+            <img src="../img/portteteu.jpeg" id="image-me">
+        </div>
+    </div>
+</section>
 
-                        Acredito que a melhor forma de aprender é colocando a teoria em prática. Por isso, gosto de criar
-                        projetos que me permitam entender não apenas o funcionamento das tecnologias individualmente, mas
-                        também como elas se integram para formar sistemas robustos, escaláveis e capazes de resolver
-                        problemas reais.
-
-                        <br />
-                        <br />
-
-                        Além do desenvolvimento técnico, procuro evoluir constantemente em áreas como arquitetura de
-                        software, bancos de dados, APIs, versionamento de código e metodologias de desenvolvimento. Tenho
-                        interesse em compreender todo o ciclo de desenvolvimento de uma aplicação, desde o planejamento e
-                        modelagem até a implementação e manutenção.
-
-                        <br />
-                        <br />
-                        
-
-                        Meu objetivo é construir uma carreira como Desenvolvedor Full Stack, adquirindo experiência prática,
-                        contribuindo para projetos de impacto e enfrentando novos desafios que impulsionem meu crescimento
-                        profissional e técnico. Estou sempre aberto a aprender novas tecnologias e expandir meus
-                        conhecimentos para entregar soluções cada vez melhores.
-                        
-                        <br />
-                        <br />
-                        
-                        Att, teteu.
-                    </p>
-                </div>
-            </section>
-
-            <section id="projects">
-                <div class="container-md">
-                    <h1 class="text-center">Projetos</h1>
-                    <div class="row row-cols-1 md:row-cols-3 g-4" id="proj-card">
-                        <div class="col-4">
-                            <div class="card h-100">
-                                <img src="..." class="card-img-top" alt="...">
-                                <div class="card-body">
-                                    <h4 class="card-title">Database Manager</h4>
-                                    <br>
-                                    <p class="card-text">This is a wider card with supporting text below as a natural
-                                        lead-in to additional content. This content is a little bit longer.</p>
-                                    </div>
-                                    <div class="card-footer">
-                                        <small class="fg-2">Last updated 3 mins ago</small>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-4">
-                                <div class="card h-100">
-                                    <img src="..." class="card-img-top" alt="...">
-                                    <div class="card-body">
-                                        <h4 class="card-title">Portfólio</h4>
-                                        <br>
-                                        <p class="card-text">This card has supporting text below as a natural lead-in to
-                                            additional content.</p>
-                                        </div>
-                                        <div class="card-footer">
-                                            <small class="fg-2">Last updated 3 mins ago</small>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-4">
-                                    <div class="card h-100">
-                                        <img src="..." class="card-img-top" alt="...">
-                                        <div class="card-body">
-                                            <h4 class="card-title">Sistema de Gerenciamento de Cinema</h4>
-                                            <br>
-                                            <p class="card-text">This is a wider card with supporting text below as a natural
-                                                lead-in to additional content. This card has even longer content than the first to
-                                                show that equal height action.</p>
-                                            </div>
-                                            <div class="card-footer">
-                                                <small class="fg-2">Last updated 3 mins ago</small>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </section>
-
-                        <section id="contact">
-                            <div>
-                                <h1>Contato</h1>
-                            </div>
-                        </section>
-                    </main>
-
-                </body>
-
-            </html>
+@section Scripts {
+    <script src="~/js/project-details.js"></script>
+}

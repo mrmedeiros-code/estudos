@@ -2,3 +2,19 @@ nav {
     background-color: #F2F0EF;
     --bs-nav-link-padding-x: 1rem;
 }
+
+@media (max-width: 991.98px) {
+    nav.navbar .container-fluid {
+        flex-wrap: wrap;
+    }
+
+    nav.navbar .container-fluid > ul.position-absolute {
+        position: static !important;
+        left: auto !important;
+        transform: none !important;
+        flex: 0 0 100%;
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
