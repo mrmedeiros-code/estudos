@@ -4,6 +4,8 @@
     const dialogDescription = document.getElementById("project-dialog-description");
     const dialogLink = document.getElementById("project-dialog-link");
     const dialogMedia = document.getElementById("project-dialog-media");
+    const dialogImage = document.getElementById("project-dialog-image");
+    const imagePlaceholder = document.getElementById("project-dialog-placeholder");
     const imageLabel = document.getElementById("project-dialog-image-label");
     const closeButton = dialog?.querySelector(".project-dialog-close");
     const projectCards = document.querySelectorAll(".project-card");
@@ -13,6 +15,8 @@
         || !(dialogDescription instanceof HTMLElement)
         || !(dialogLink instanceof HTMLAnchorElement)
         || !(dialogMedia instanceof HTMLElement)
+        || !(dialogImage instanceof HTMLImageElement)
+        || !(imagePlaceholder instanceof HTMLElement)
         || !(imageLabel instanceof HTMLElement)
         || !(closeButton instanceof HTMLButtonElement)
         || projectCards.length === 0) {
@@ -40,9 +44,39 @@
 
         dialogTitle.textContent = title.textContent.trim();
         dialogDescription.textContent = description.textContent.trim();
-        dialogMedia.setAttribute("aria-label", `Imagem ilustrativa de ${title.textContent.trim()}`);
         imageLabel.textContent = `Imagem de ${title.textContent.trim()}`;
+        const projectImage = card.dataset.projectImage?.trim();
         const projectUrl = card.dataset.projectUrl?.trim();
+
+        if (projectImage) {
+            let imageSource;
+
+            try {
+                imageSource = new URL(projectImage, window.location.href);
+            } catch {
+                throw new Error(`The project image for "${title.textContent.trim()}" has an invalid URL.`);
+            }
+
+            if (imageSource.protocol !== "http:" && imageSource.protocol !== "https:") {
+                throw new Error(`The project image for "${title.textContent.trim()}" must use HTTP or HTTPS.`);
+            }
+
+            dialogImage.src = imageSource.href;
+            dialogImage.alt = `Imagem do projeto ${title.textContent.trim()}`;
+            dialogImage.hidden = false;
+            imagePlaceholder.hidden = true;
+            dialogImage.onerror = () => {
+                dialogImage.hidden = true;
+                imagePlaceholder.hidden = false;
+                console.error(`Unable to load the project image for "${title.textContent.trim()}".`);
+            };
+        } else {
+            dialogImage.removeAttribute("src");
+            dialogImage.alt = "";
+            dialogImage.hidden = true;
+            dialogImage.onerror = null;
+            imagePlaceholder.hidden = false;
+        }
 
         if (projectUrl) {
             let destination;
@@ -59,11 +93,9 @@
 
             dialogLink.href = destination.href;
             dialogLink.setAttribute("aria-label", `Abrir ${title.textContent.trim()} em nova aba`);
-            dialogLink.hidden = false;
         } else {
             dialogLink.removeAttribute("href");
             dialogLink.removeAttribute("aria-label");
-            dialogLink.hidden = true;
         }
 
         activeCard = card;

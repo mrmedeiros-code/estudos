@@ -230,20 +230,16 @@ body {
     text-decoration: none;
 }
 
-.project-dialog-link[hidden] {
-    display: none;
-}
-
-.project-dialog-link .project-dialog-media {
+.project-dialog-link[href] .project-dialog-media {
     transition: border-color 180ms ease, filter 180ms ease;
 }
 
-.project-dialog-link:hover .project-dialog-media {
+.project-dialog-link[href]:hover .project-dialog-media {
     border-color: var(--site-accent);
     filter: brightness(0.98);
 }
 
-.project-dialog-link:focus-visible {
+.project-dialog-link[href]:focus-visible {
     outline: 3px solid var(--site-accent);
     outline-offset: 4px;
     border-radius: 0.75rem;
@@ -252,16 +248,32 @@ body {
 .project-dialog-media {
     display: grid;
     aspect-ratio: 16 / 9;
-    place-content: center;
-    gap: 0.75rem;
+    overflow: hidden;
     border: 1px solid var(--site-border);
     border-radius: 0.75rem;
     background: linear-gradient(135deg, #e9eeeb, #f7f8f6);
     color: var(--site-muted);
+}
+
+.project-dialog-image,
+.project-dialog-placeholder {
+    grid-area: 1 / 1;
+}
+
+.project-dialog-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.project-dialog-placeholder {
+    display: grid;
+    place-content: center;
+    gap: 0.75rem;
     text-align: center;
 }
 
-.project-dialog-media i {
+.project-dialog-placeholder i {
     color: var(--site-accent);
     font-size: 2rem;
 }

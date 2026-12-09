@@ -51,8 +51,10 @@
         <h2>Projetos</h2>
         <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3" id="proj-card">
             <div class="col">
-                <article class="card project-card h-100" role="button" tabindex="0" data-project-url=""
-                    aria-haspopup="dialog" aria-controls="project-dialog">
+                <article class="card project-card h-100" role="button" tabindex="0"
+                         data-project-image="../img/1762197536806.jpg"
+                         data-project-url="https://lnkd.in/p/d_2QkFKA"
+                         aria-haspopup="dialog" aria-controls="project-dialog">
                     <div class="card-body">
                         <h3 class="card-title">Database Manager</h3>
                         <p class="card-text">
@@ -63,8 +65,10 @@
                 </article>
             </div>
             <div class="col">
-                <article class="card project-card h-100" role="button" tabindex="0" data-project-url=""
-                    aria-haspopup="dialog" aria-controls="project-dialog">
+                <article class="card project-card h-100" role="button" tabindex="0"
+                         data-project-image="../img/portfol.jpg"
+                         data-project-url=""
+                         aria-haspopup="dialog" aria-controls="project-dialog">
                     <div class="card-body">
                         <h3 class="card-title">Portfólio</h3>
                         <p class="card-text">Este é o meu portfólio. Feito com ASP.NET Core, Bootstrap e JavaScript.</p>
@@ -72,8 +76,10 @@
                 </article>
             </div>
             <div class="col">
-                <article class="card project-card h-100" role="button" tabindex="0" data-project-url=""
-                    aria-haspopup="dialog" aria-controls="project-dialog">
+                <article class="card project-card h-100" role="button" tabindex="0"
+                         data-project-image="../img/videoframe_13261.png"
+                         data-project-url="https://lnkd.in/p/dFJdutYm"
+                         aria-haspopup="dialog" aria-controls="project-dialog">
                     <div class="card-body">
                         <h3 class="card-title">Sistema de Gerenciamento de Cinema</h3>
                         <p class="card-text">
@@ -89,14 +95,16 @@
 
 <dialog class="project-dialog" id="project-dialog" aria-labelledby="project-dialog-title"
     aria-describedby="project-dialog-description">
-    <button class="project-dialog-close" type="button">
+    <button class="project-dialog-close" type="button" aria-label="Fechar detalhes do projeto">
         <i class="bi bi-x-lg" aria-hidden="true"></i>
     </button>
-    <a class="project-dialog-link" id="project-dialog-link" target="_blank" rel="noopener noreferrer" hidden>
-        <div class="project-dialog-media" id="project-dialog-media" role="img"
-            aria-label="Espaço reservado para a imagem do projeto">
-            <i class="bi bi-image" aria-hidden="true"></i>
-            <span id="project-dialog-image-label">Imagem do projeto</span>
+    <a class="project-dialog-link" id="project-dialog-link" target="_blank" rel="noopener noreferrer">
+        <div class="project-dialog-media" id="project-dialog-media">
+            <img class="project-dialog-image" id="project-dialog-image" alt="" hidden>
+            <div class="project-dialog-placeholder" id="project-dialog-placeholder">
+                <i class="bi bi-image" aria-hidden="true"></i>
+                <span id="project-dialog-image-label">Imagem do projeto</span>
+            </div>
         </div>
     </a>
     <div class="project-dialog-caption">
