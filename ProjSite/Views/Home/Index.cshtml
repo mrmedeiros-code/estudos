@@ -51,9 +51,8 @@
         <h2>Projetos</h2>
         <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3" id="proj-card">
             <div class="col">
-                <article class="card project-card h-100" role="button" tabindex="0"
-                         data-project-url=""
-                         aria-haspopup="dialog" aria-controls="project-dialog">
+                <article class="card project-card h-100" role="button" tabindex="0" data-project-url=""
+                    aria-haspopup="dialog" aria-controls="project-dialog">
                     <div class="card-body">
                         <h3 class="card-title">Database Manager</h3>
                         <p class="card-text">
@@ -64,9 +63,8 @@
                 </article>
             </div>
             <div class="col">
-                <article class="card project-card h-100" role="button" tabindex="0"
-                         data-project-url=""
-                         aria-haspopup="dialog" aria-controls="project-dialog">
+                <article class="card project-card h-100" role="button" tabindex="0" data-project-url=""
+                    aria-haspopup="dialog" aria-controls="project-dialog">
                     <div class="card-body">
                         <h3 class="card-title">Portfólio</h3>
                         <p class="card-text">Este é o meu portfólio. Feito com ASP.NET Core e Bootstrap.</p>
@@ -74,9 +72,8 @@
                 </article>
             </div>
             <div class="col">
-                <article class="card project-card h-100" role="button" tabindex="0"
-                         data-project-url=""
-                         aria-haspopup="dialog" aria-controls="project-dialog">
+                <article class="card project-card h-100" role="button" tabindex="0" data-project-url=""
+                    aria-haspopup="dialog" aria-controls="project-dialog">
                     <div class="card-body">
                         <h3 class="card-title">Sistema de Gerenciamento de Cinema</h3>
                         <p class="card-text">
@@ -91,14 +88,13 @@
 </section>
 
 <dialog class="project-dialog" id="project-dialog" aria-labelledby="project-dialog-title"
-        aria-describedby="project-dialog-description">
-    <button class="project-dialog-close" type="button" aria-label="Fechar detalhes do projeto">
+    aria-describedby="project-dialog-description">
+    <button class="project-dialog-close" type="button">
         <i class="bi bi-x-lg" aria-hidden="true"></i>
     </button>
-    <a class="project-dialog-link" id="project-dialog-link" target="_blank"
-       rel="noopener noreferrer" hidden>
+    <a class="project-dialog-link" id="project-dialog-link" target="_blank" rel="noopener noreferrer" hidden>
         <div class="project-dialog-media" id="project-dialog-media" role="img"
-             aria-label="Espaço reservado para a imagem do projeto">
+            aria-label="Espaço reservado para a imagem do projeto">
             <i class="bi bi-image" aria-hidden="true"></i>
             <span id="project-dialog-image-label">Imagem do projeto</span>
         </div>
@@ -115,7 +111,7 @@
         <p class="contact-intro">
             Ta afim de trocar uma ideia ou até mesmo jogar algo, sei lá
         </p>
-        <div class="contact-options" aria-label="Canais de contato de exemplo">
+        <div class="contact-options">
             <div class="contact-email-preview">
                 <span class="contact-icon" aria-hidden="true">
                     <i class="bi bi-envelope"></i>
@@ -125,6 +121,19 @@
                     <strong class="contact-email-value">matheusrodrigues03.contato@gmail.com</strong>
                 </span>
             </div>
+            <a class="contact-label text-decoration-none" href="@Url.Content(" ~/files/Relatorio_Sucuri.docx")"
+                download="Relatorio_Sucuri.docx">
+                <div class="contact-email-preview">
+                    <span class="contact-icon" aria-hidden="true">
+                        <i class="bi bi-briefcase"></i>
+                    </span>
+
+                    <span class="contact-email-copy">
+                        <span class="contact-label"></span>
+                        <strong class="contact-email-value">Currículo</strong>
+                    </span>
+                </div>
+            </a>
             <div class="contact-social-preview">
                 <i class="bi bi-github" aria-hidden="true"></i>
                 <a href="https://github.com/mrmedeiros-code" style="text-decoration: none; color: black;">
@@ -136,11 +145,10 @@
                     <span>Instagram</span>
                 </a>
             </div>
-            <img src="../img/portteteu.jpeg" id="image-me">
         </div>
     </div>
 </section>
 
 @section Scripts {
-    <script src="~/js/project-details.js"></script>
+<script src="~/js/project-details.js"></script>
 }
